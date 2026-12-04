@@ -1,0 +1,14 @@
+{"games": [
+ {"id": "breakout-1", "name": "Steady Climber", "creator": "dev-a", "total_visits": 5200, "favorites": 420, "avg_session_length": 540, "days_since_release": 10, "daily_visits": [48, 55, 61, 70, 95, 130, 180, 250, 330, 420, 520, 640, 730, 810]},
+ {"id": "spike-1", "name": "One Day Wonder", "creator": "dev-b", "total_visits": 4100, "favorites": 90, "avg_session_length": 180, "days_since_release": 20, "daily_visits": [52, 48, 55, 50, 49, 51, 47, 2000, 52, 50, 48, 53, 49, 51]},
+ {"id": "flat-1", "name": "Steady Eddie", "creator": "dev-c", "total_visits": 20000, "favorites": 600, "avg_session_length": 300, "days_since_release": 200, "daily_visits": [295, 305, 298, 302, 300, 297, 303, 299, 301, 296, 304, 300, 298, 302]},
+ {"id": "decline-1", "name": "Fading Star", "creator": "dev-d", "total_visits": 15000, "favorites": 800, "avg_session_length": 420, "days_since_release": 90, "daily_visits": [820, 790, 760, 700, 640, 580, 500, 420, 340, 260, 180, 120, 80, 55]},
+ {"id": "grower-1", "name": "Slow Burn", "creator": "dev-e", "total_visits": 8000, "favorites": 300, "avg_session_length": 360, "days_since_release": 45, "daily_visits": [98, 102, 108, 112, 120, 128, 135, 143, 152, 162, 172, 183, 195, 208]},
+ {"id": "rocket-1", "name": "Fresh Rocket", "creator": "dev-f", "total_visits": 2100, "favorites": 260, "avg_session_length": 600, "days_since_release": 3, "daily_visits": [5, 12, 30, 60, 110, 170, 240, 300, 360, 420, 460, 490, 510, 520]},
+ {"id": "revival-1", "name": "Old Revival", "creator": "dev-g", "total_visits": 12000, "favorites": 500, "avg_session_length": 480, "days_since_release": 300, "daily_visits": [95, 105, 100, 110, 130, 160, 200, 250, 310, 380, 450, 520, 580, 620]},
+ {"id": "viral-1", "name": "Viral Hit", "creator": "dev-h", "total_visits": 6100, "favorites": 700, "avg_session_length": 660, "days_since_release": 14, "daily_visits": [180, 210, 240, 280, 340, 420, 520, 650, 800, 980, 1150, 1300, 1420, 1520]},
+ {"id": "dead-1", "name": "Ghost Town", "creator": "dev-i", "total_visits": 2000, "favorites": 20, "avg_session_length": 120, "days_since_release": 60, "daily_visits": [10, 9, 11, 10, 9, 10, 11, 9, 10, 10, 9, 11, 10, 9]},
+ {"id": "big-1", "name": "Too Big", "creator": "dev-j", "total_visits": 30000, "favorites": 2000, "avg_session_length": 700, "days_since_release": 12, "daily_visits": [500, 600, 700, 800, 900, 1000, 1100, 1200, 1300, 1400, 1500, 1600, 1700, 1800]},
+ {"id": "favflat-1", "name": "Loved But Flat", "creator": "dev-k", "total_visits": 10000, "favorites": 900, "avg_session_length": 500, "days_since_release": 40, "daily_visits": [198, 202, 199, 201, 200, 203, 197, 200, 201, 199, 202, 200, 198, 201]},
+ {"id": "camel-1", "name": "Camel Case", "creator": "dev-l", "totalVisits": 4500, "favorites": 350, "averageSessionLength": 500, "daysSinceRelease": 8, "dailyVisits": [40, 48, 55, 65, 80, 100, 130, 170, 220, 280, 350, 430, 510, 600]}
+]}
